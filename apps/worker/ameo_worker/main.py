@@ -33,6 +33,8 @@ from .services.memory_db import MemoryDB
 from .settings import get_settings
 from .state import get_status
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 app = FastAPI(title="AMEO Worker", version="0.2.0")
